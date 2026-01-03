@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { Vazirmatn } from "next/font/google";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import "./globals.css";
 
 const vazirmatn = Vazirmatn({
@@ -12,8 +10,8 @@ const vazirmatn = Vazirmatn({
 });
 
 export const metadata: Metadata = {
-  title: "فروشگاه عطر و ادکلن",
-  description: "بهترین عطرها برای شما",
+  title: "فروشگاه عطر و ادکلن وودمارت",
+  description: "خرید آنلاین انواع عطر و ادکلن اورجینال با ضمانت اصالت کالا",
 };
 
 export default function RootLayout({
@@ -22,15 +20,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fa" dir="rtl">
-      <body
-        className={`${vazirmatn.variable} font-vazir bg-background text-text-main antialiased flex flex-col min-h-screen`}
-      >
-        <Header />
-        <main className="flex-grow pt-16">
-          {children}
-        </main>
-        <Footer />
+    <html lang="fa" dir="rtl" className={vazirmatn.variable} suppressHydrationWarning>
+      <body suppressHydrationWarning>
+        {children}
       </body>
     </html>
   );

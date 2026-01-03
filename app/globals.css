@@ -2,11 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
-html {
-  scroll-behavior: smooth;
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    direction: rtl;
+  }
 
-body {
-  background-color: theme('colors.background');
-  color: theme('colors.text-main');
+  body {
+    background-color: theme('colors.background');
+    color: theme('colors.text-main');
+    font-family: var(--font-vazirmatn), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  }
 }
