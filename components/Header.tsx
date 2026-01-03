@@ -3,7 +3,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Search, Heart, ShoppingCart, User, Menu, X, Shuffle, Gift, ChevronDown, LogOut, Loader2 } from "lucide-react";
+import { Search, Heart, ShoppingCart, User, Menu, X, Gift, ChevronDown, LogOut, Loader2 } from "lucide-react";
 import { useUI } from "@/context/UIContext";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WishlistContext";

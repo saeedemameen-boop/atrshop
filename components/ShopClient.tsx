@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Filter, Check, X, SlidersHorizontal, ArrowDownWideArrow } from "lucide-react";
+import { Check, X, SlidersHorizontal, ArrowDownAZ } from "lucide-react";
 import ProductCard from "@/components/ProductCard";
 
 interface ShopClientProps {
@@ -183,7 +183,7 @@ export default function ShopClient({ initialProducts, categories, brands }: Shop
                             فیلترها
                         </button>
                         <div className="flex items-center gap-3 bg-gray-50 px-4 py-2 rounded-2xl border border-gray-100 flex-1 md:flex-none">
-                            <ArrowDownWideArrow className="w-5 h-5 text-primary" />
+                            <ArrowDownAZ className="w-5 h-5 text-primary" />
                             <select
                                 value={sortOption}
                                 onChange={(e) => setSortOption(e.target.value)}
